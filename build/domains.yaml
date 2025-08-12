@@ -1,0 +1,7 @@
+default: uart_at_cmd
+build_dir: /home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build
+domains:
+  - name: uart_at_cmd
+    build_dir: /home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/uart_at_cmd
+flash_order:
+  - uart_at_cmd

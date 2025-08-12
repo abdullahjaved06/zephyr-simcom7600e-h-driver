@@ -1,0 +1,13 @@
+# Target labels
+ uart_at_cmd
+# Source files and their labels
+/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/CMakeFiles/uart_at_cmd
+/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/CMakeFiles/uart_at_cmd.rule
+/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/CMakeFiles/uart_at_cmd-complete.rule
+/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-build.rule
+/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-configure.rule
+/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-download.rule
+/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-install.rule
+/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-mkdir.rule
+/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-patch.rule
+/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-update.rule

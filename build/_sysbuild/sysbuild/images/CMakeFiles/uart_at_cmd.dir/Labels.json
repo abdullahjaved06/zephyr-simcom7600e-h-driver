@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/CMakeFiles/uart_at_cmd"
+		},
+		{
+			"file" : "/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/CMakeFiles/uart_at_cmd.rule"
+		},
+		{
+			"file" : "/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/CMakeFiles/uart_at_cmd-complete.rule"
+		},
+		{
+			"file" : "/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-build.rule"
+		},
+		{
+			"file" : "/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-configure.rule"
+		},
+		{
+			"file" : "/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-download.rule"
+		},
+		{
+			"file" : "/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-install.rule"
+		},
+		{
+			"file" : "/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-mkdir.rule"
+		},
+		{
+			"file" : "/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-patch.rule"
+		},
+		{
+			"file" : "/home/abdullah/Abdullah/Projects/projects/AircraftMonitoringDevice/Firmware/custom_drivers/uart_at_cmd/build/_sysbuild/sysbuild/images/uart_at_cmd-prefix/src/uart_at_cmd-stamp/uart_at_cmd-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"uart_at_cmd"
+		],
+		"name" : "uart_at_cmd"
+	}
+}
